@@ -1,0 +1,7 @@
+id,eta,fecha_recepcion,estado,control_finalizado,fecha_control_fin
+IMP-001,2025-10-25,2025-10-22 10:30,finalizado,,
+IMP-002,25/10/2025,,en proceso,,
+IMP-003,2025/10/28,2025/10/26 08:15:00,Finalizada,,
+IMP-004,28-10-2025,28-10-2025 12:00:00,,,2025-10-29 18:00
+IMP-005,2025.10.30,,,1,
+IMP-006,2025-11-01,,,
