@@ -1,0 +1,7 @@
+﻿id_importacion,fecha_estimada_recepcion,fecha_hora_ingreso_importacion,estado
+IMP-001,2025-10-25,2025-10-22 10:30,finalizado
+IMP-002,2025-10-25,,en proceso de control
+IMP-003,2025-10-28,2025-10-26 08:15,finalizado
+IMP-004,2025-10-28,2025-10-28 12:00,finalizado
+IMP-005,2025-10-30,,finalizado
+IMP-006,2025-11-01,,en proceso de control
